@@ -1,5 +1,5 @@
 import "@/styles/policy.css";
-import "./privacy.css";
+import "@/styles/privacy.css";
 
 const EFFECTIVE_DATE = "October 10, 2026";
 const CONTACT_EMAIL = "husseinshakir81@gmail.com";
