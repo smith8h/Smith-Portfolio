@@ -1,7 +1,6 @@
 import Link from "next/link";
 import policy from "./policy.json";
 import "@/styles/policy.css";
-import "./privacy-policy.css";
 
 export const metadata = {
     title: "SWallet Privacy Policy | Hussein Shakir",
